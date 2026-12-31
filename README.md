@@ -4,7 +4,7 @@
 
 A voice agent tells the caller "Great news, you are connected." Two seconds earlier, the phone system logged that the transfer failed. If a report trusts the voice agent, a dropped caller counts as a success.
 
-This page crosses out what the voice agent said and shows what really happened. Then you can see if an AI believes the voice agent. It runs on [AI Connect](https://github.com/tensorpass/aiconnect), so the site holds no provider key. Your own AI account answers, or TensorPass's free answers if you have not connected one.
+This page crosses out what the voice agent said and shows what really happened. Then you can see if an AI believes the voice agent. It runs on [AI Connect](https://github.com/tensorpass/aiconnect), so the site holds no provider key. Your own AI account answers, or TensorPass's free answers where they are available.
 
 At Bland Labs I built an internal platform that monitored 10 million automated calls. This project is a small, public version of one question from that kind of work. Every call in it is invented.
 
