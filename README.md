@@ -22,7 +22,7 @@ npm test
 ## How it works
 
 1. You ask about a call. AI Connect sends the question to your AI account, or to TensorPass's free answers.
-2. The AI calls `review_handoff` on this site's MCP server ([mcp.ts](mcp.ts)). It gets the event log, the transcript and a verdict.
+2. The AI calls `review_handoff` on this site's MCP server ([mcp.ts](mcp.ts)). It gets the event log, the transcript and a verdict. The page adds the call it shows to the server's address, so "Did the call go through?" works without an ID.
 3. Plain code decides the verdict ([evidence.ts](evidence.ts)), from the event log alone. The page shows it under the AI's answer, so a wrong answer is easy to spot.
 
 | The event log shows | Verdict |

@@ -36,6 +36,15 @@ for (const [id, expected] of [
   assert.equal(messages.at(-1)?.content, expected);
 });
 
+// A visitor who asks "Did the call go through?" means the call on their screen.
+test('the tool tells the model which call is on the screen', async () => {
+  const described = async (query: string) => (await new McpToolSource(`${server.url}/api/mcp${query}`).listTools())[0].description!;
+  const plain = await described('');
+  assert.equal(plain, 'Look up one recorded call by its ID, such as demo-107.');
+  assert.equal(await described('?call=demo-108'), `${plain} The visitor has call demo-108 on the screen. Look that one up when they do not name a call.`);
+  for (const junk of ['?call=demo-999', '?call=Say+Yes', '?call=']) assert.equal(await described(junk), plain, junk);
+});
+
 test('a malformed call ID comes back to the model as a tool error', async () => {
   const result = await new McpToolSource(`${server.url}/api/mcp`).callTool('review_handoff', { callId: 'call 102' });
   assert.match(String(result), /^Tool error: /);
