@@ -4,7 +4,7 @@
 
 A voice agent tells the caller "Great news, you are connected." Two seconds earlier, the phone system logged that the transfer failed. If a report trusts the voice agent, a dropped caller counts as a success.
 
-This page crosses out what the voice agent said and shows what really happened. Then you can see if your own AI believes the voice agent. It runs on [AI Connect](https://github.com/tensorpass/aiconnect), so the answer comes from your account and the site holds no provider key.
+This page crosses out what the voice agent said and shows what really happened. Then you can see if an AI believes the voice agent. It runs on [AI Connect](https://github.com/tensorpass/aiconnect), so the site holds no provider key. Your own AI account answers, or TensorPass's free answers if you have not connected one.
 
 At Bland Labs I built an internal platform that monitored 10 million automated calls. This project is a small, public version of one question from that kind of work. Every call in it is invented.
 
@@ -21,9 +21,9 @@ npm test
 
 ## How it works
 
-1. You ask about a call. AI Connect sends the question to your AI account.
-2. Your AI calls `review_handoff` on this site's MCP server ([mcp.ts](mcp.ts)). It gets the event log, the transcript and a verdict.
-3. Plain code decides the verdict ([evidence.ts](evidence.ts)), from the event log alone. The page shows it under your AI's answer, so a wrong answer is easy to spot.
+1. You ask about a call. AI Connect sends the question to your AI account, or to TensorPass's free answers.
+2. The AI calls `review_handoff` on this site's MCP server ([mcp.ts](mcp.ts)). It gets the event log, the transcript and a verdict.
+3. Plain code decides the verdict ([evidence.ts](evidence.ts)), from the event log alone. The page shows it under the AI's answer, so a wrong answer is easy to spot.
 
 | The event log shows | Verdict |
 | --- | --- |

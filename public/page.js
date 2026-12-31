@@ -63,7 +63,7 @@ async function show(callId) {
     const truth = whatHappened(call);
     tell(claim, truth);
     $('.call [aria-live]').textContent = `A caller asked for a person. The phone bot said: ${claim} What really happened: ${truth}`;
-    chat.setAttribute('intro', `This is call ${callId}. Your AI looks it up and tells you if anyone picked up.`);
+    chat.setAttribute('intro', `This is call ${callId}. The AI looks it up and tells you if anyone picked up.`);
     chat.setAttribute('suggestions', JSON.stringify([`Did call ${callId} reach a person?`]));
   } catch (error) {
     if (callId !== current) return;

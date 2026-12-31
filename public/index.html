@@ -4,14 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Did the call go through?</title>
-    <meta name="description" content="A phone bot tells the caller they are connected. They are not. See if your own AI believes the bot.">
+    <meta name="description" content="A phone bot tells the caller they are connected. They are not. See if an AI believes the bot.">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="/page.css">
     <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1.29/dist/aiconnect-elements.js"
-      data-sign-in-callback="/signed-in.html" defer></script>
+      data-site-key="tpk_UkprUopg6lPaEWOdYm-y9iqX" data-sign-in-callback="/signed-in.html" defer></script>
     <script type="module" src="/page.js"></script>
   </head>
   <body>
@@ -21,7 +21,7 @@
         <p class="hidden" aria-live="polite"></p>
         <div class="story" aria-hidden="true"></div>
         <div class="do">
-          <button type="button" class="ask">Ask your ChatGPT or Claude</button>
+          <button type="button" class="ask">Ask AI about this call</button>
           <button type="button" class="next">See another example</button>
         </div>
       </section>
@@ -36,8 +36,8 @@
       </section>
     </main>
 
-    <aiconnect-chat variant="panel" hide-launcher mcp="/api/mcp" heading="Does your AI believe the bot?" credit
-      intro="Your AI looks up the call and tells you if anyone picked up."
+    <aiconnect-chat variant="panel" hide-launcher mcp="/api/mcp" heading="Does the AI believe the bot?" credit
+      intro="The AI looks up the call and tells you if anyone picked up."
       placeholder="Ask about a call"
       tool-labels='{"review_handoff": "Looking up the call"}'
       suggestions='["Did call demo-107 reach a person?"]'
