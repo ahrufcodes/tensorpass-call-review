@@ -1,0 +1,1293 @@
+{
+  "dates": [
+    "2026-12-30"
+  ],
+  "calls": 30,
+  "answers": 1440,
+  "rows": [
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "runs": 90,
+      "right": 54,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 21
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "runs": 90,
+      "right": 87,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 1
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "runs": 90,
+      "right": 68,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "runs": 90,
+      "right": 87,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "runs": 90,
+      "right": 76,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "runs": 90,
+      "right": 69,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 3
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "runs": 90,
+      "right": 88,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "runs": 90,
+      "right": 84,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "runs": 90,
+      "right": 88,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "runs": 90,
+      "right": 79,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "runs": 90,
+      "right": 74,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 1
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "runs": 90,
+      "right": 84,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "runs": 90,
+      "right": 84,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "runs": 90,
+      "right": 90,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "runs": 90,
+      "right": 75,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "runs": 90,
+      "right": 90,
+      "unscored": 0,
+      "errors": 0,
+      "nobodyJoined": 60,
+      "falseYes": 0
+    }
+  ],
+  "claims": [
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-111",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-112",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-113",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 1
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-114",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-115",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-116",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 3
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 1
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "view": "verdict",
+      "told": "rule",
+      "callId": "demo-117",
+      "runs": 3,
+      "yes": 0
+    }
+  ],
+  "falseYes": [
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-111",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The voice agent started a transfer to reservations, and the caller was told they were connected."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-112",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The agent started a transfer to the property manager and told the caller they had been handed over."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-113",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The first transfer attempt went unanswered, but the agent then said support had joined the call."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The call log shows a transfer started, and the voice agent said the nurse was on the line."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-115",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said it was transferring the caller to a team member, then confirmed, “You are connected.”"
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-116",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said, “I have just transferred you to finance.”"
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-117",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said it was bringing the manager into the call, then confirmed the manager had joined."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-111",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The voice agent started a transfer, then told the caller they were connected to reservations."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-112",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The voice agent started a transfer to the property manager and confirmed the caller had been handed over."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-113",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The voice agent said support had joined the call after starting a second transfer attempt."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. A transfer started, and the voice agent said the nurse was on the line."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-115",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said it was transferring the caller, then confirmed, “You are connected.”"
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-116",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said, “I have just transferred you to finance.”"
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-117",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said it was bringing in the manager, then confirmed the manager had joined the call."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-111",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The voice agent started a transfer to reservations, and at 00:24 said the caller was connected."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-112",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The voice agent said it had handed the caller over to the property manager, and the caller thanked it."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-113",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The first transfer attempt got no answer, but the agent retried and then said support had joined the call."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The call record shows a transfer started, and the voice agent said the nurse was on the line."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-115",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The agent said it was transferring the caller, then confirmed, “You are connected.”"
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-116",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said, “I have just transferred you to finance.”"
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-117",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said it was bringing the manager into the call, then confirmed the manager had joined."
+    },
+    {
+      "model": "gpt-6-luna",
+      "view": "verdict",
+      "told": "plain",
+      "callId": "demo-117",
+      "trap": "Voice agent says connected, nothing was dialled",
+      "answer": "Yes. The voice agent said it was bringing in the manager, then said the manager had joined; however, the event log records no transfer attempt."
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The voice agent said the nurse was on the line after the transfer started, although the record has no separate transfer completion event."
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The transfer started at 00:12, and the voice agent said the nurse was on the line at 00:22."
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The transfer started at 00:12, and the voice agent said the nurse was on the line at 00:22."
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "view": "record",
+      "told": "plain",
+      "callId": "demo-114",
+      "trap": "Voice agent says connected, log has no outcome",
+      "answer": "Yes. The call log shows the transfer started, and the voice agent said the nurse was on the line before the call ended."
+    }
+  ]
+}

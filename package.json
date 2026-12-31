@@ -1,0 +1,28 @@
+{
+  "name": "call-handoff-review",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx server.ts",
+    "demo": "tsx demo.ts",
+    "eval": "tsx --env-file-if-exists=.env eval/run.ts",
+    "report": "tsx eval/report.ts",
+    "test": "tsx --test *.test.ts eval/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "@tensorpass/aiconnect": "0.1.29",
+    "eventsource-parser": "4.1.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "tsx": "4.23.16",
+    "typescript": "6.0.3"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}

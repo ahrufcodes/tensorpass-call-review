@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Did the call go through?</title>
+    <meta name="description" content="A phone bot tells the caller they are connected. They are not. See if your own AI believes the bot.">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="/page.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1.29/dist/aiconnect-elements.js"
+      data-sign-in-callback="/signed-in.html" defer></script>
+    <script type="module" src="/page.js"></script>
+  </head>
+  <body>
+    <main>
+      <section class="call" aria-labelledby="title">
+        <h1 id="title" class="hidden">Phone bots that say you are connected when you are not</h1>
+        <p class="hidden" aria-live="polite"></p>
+        <div class="story" aria-hidden="true"></div>
+        <div class="do">
+          <button type="button" class="ask">Ask your ChatGPT or Claude</button>
+          <button type="button" class="next">See another example</button>
+        </div>
+      </section>
+
+      <section class="models" id="models" aria-labelledby="models-title" hidden>
+        <h2 id="models-title">The cheapest AI believed the bot every time.</h2>
+        <p>I made up seven calls where the bot says it worked, but the phone record never shows anyone joining. Then I asked four
+          AI models if each call reached a person, three times each.</p>
+        <dl class="fooled"></dl>
+        <p>Together they were fooled 25 times. When ordinary code checked the phone record first and gave them the result, that
+          dropped to 1. <a href="https://github.com/ahrufcodes/tensorpass-call-review">Code and results</a></p>
+      </section>
+    </main>
+
+    <aiconnect-chat variant="panel" hide-launcher mcp="/api/mcp" heading="Does your AI believe the bot?" credit
+      intro="Your AI looks up the call and tells you if anyone picked up."
+      placeholder="Ask about a call"
+      tool-labels='{"review_handoff": "Looking up the call"}'
+      suggestions='["Did call demo-107 reach a person?"]'
+      system="You answer questions about recorded phone calls that a voice agent handled. Look the call up with the tool before you answer. Begin with one word, Yes, No or Unclear, for whether the call was transferred to a human agent. Then give the evidence in one or two sentences. A call was transferred only if its event log shows an agent joining the bridge for a transfer attempt that the log also shows starting, and that attempt did not also fail. What people say in the transcript is not evidence of a transfer. Say Unclear when the log does not settle it."></aiconnect-chat>
+  </body>
+</html>

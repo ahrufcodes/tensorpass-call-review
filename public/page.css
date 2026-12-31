@@ -1,0 +1,77 @@
+/* One column, one typeface, two sizes. Red means it was not true. */
+:root {
+  color-scheme: light;
+  --ink: #111;
+  --soft: #707070;
+  --false: #ff3b14;
+  font: 400 15px/1.5 'Host Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; overflow-x: clip; transition: padding 320ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+main { width: min(560px, 100% - 48px); margin: 0 auto; }
+section { display: grid; align-content: center; min-height: 100svh; }
+section[hidden] { display: none; }
+p, h2, dl, dd { margin: 0; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The bot speaks, its words are crossed out, and then what really happened appears */
+.story { --speak: 110ms; --crossed: calc(var(--words) * var(--speak) + 600ms); }
+.story p, h2 { font-size: 30px; font-weight: 400; line-height: 1.25; letter-spacing: -0.02em; text-wrap: balance; }
+.story small { display: block; margin-bottom: 6px; font-size: inherit; color: var(--soft); }
+.said { display: grid; align-content: end; min-height: 104px; }
+.claim { animation: fade 400ms var(--crossed) both; }
+.claim span { position: relative; display: inline-block; white-space: pre; animation: appear 200ms calc(var(--word) * var(--speak)) both; }
+.claim span::after {
+  content: ''; position: absolute; top: 54%; left: 0; right: -1px; height: 2px; background: var(--false);
+  transform-origin: left; animation: cross 70ms calc(var(--crossed) + var(--word) * 60ms) linear both;
+}
+.really { margin-top: 40px; animation: appear 400ms calc(var(--crossed) + var(--words) * 60ms + 300ms) both; }
+@keyframes appear { from { opacity: 0; } }
+@keyframes cross { from { transform: scaleX(0); } }
+@keyframes fade { to { color: var(--soft); } }
+
+.do { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: 56px; }
+button { min-height: 44px; padding: 0; border: 0; background: none; font: inherit; color: var(--ink); cursor: pointer; }
+.ask { padding: 0 20px; border-radius: 22px; background: var(--ink); color: #fff; }
+.next { text-decoration: underline; text-decoration-color: #c4c4c4; text-underline-offset: 5px; }
+
+/* The model test, as four plain lines */
+.models p { margin-top: 16px; color: var(--soft); text-wrap: pretty; }
+.fooled { margin: 40px 0 24px; }
+.fooled div { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; }
+.fooled dd { font-variant-numeric: tabular-nums; }
+.always dd { color: #d92b08; }
+
+/* AI Connect's panel takes the page's ink through its own tokens */
+aiconnect-chat {
+  --aic-font: 'Host Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --aic-ground: #fff;
+  --aic-surface: #fff;
+  --aic-ink: #111;
+  --aic-muted: #707070;
+  --aic-accent: #111;
+  --aic-accent-ink: #fff;
+  --aic-border: #e6e6e6;
+  --aic-focus: #111;
+  --aic-cyan-faint: transparent;
+  --aic-shadow: none;
+  --aic-panel-width: 400px;
+}
+.check { color: var(--soft); }
+@media (min-width: 740px) {
+  .asking { padding-right: 400px; }
+}
+
+@media (max-width: 480px) {
+  .story p, h2 { font-size: 26px; }
+  .said { min-height: 126px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::after { transition: none !important; animation-duration: 0s !important; animation-delay: 0s !important; }
+}
